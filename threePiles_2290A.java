@@ -8,7 +8,7 @@ public class threePiles_2290A {
         while (t-- > 0) {
             int a = sc.nextInt();
             int b = sc.nextInt();
-            int c = sc.nextInt();\
+            int c = sc.nextInt();
             if (b - a == 1 && c - b == 1) {
                 System.out.println("YES");
             } else {
